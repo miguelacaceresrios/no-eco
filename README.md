@@ -1,5 +1,5 @@
-NUCIFRAGA
-Sistema personal de gestión financiera
+
+>Sistema personal de gestión financiera
 
 Nucifraga columbiana es un ave que recolecta semillas y las almacena
 en diferentes lugares para recuperarlas posteriormente.
